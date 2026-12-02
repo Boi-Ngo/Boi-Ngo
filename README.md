@@ -14,6 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 --> 
+
+<br> <br> 
 ​<div align= "center"> 
 **everything rn is a HEAVY wip, expect changes to everything including the dni + byi here.**
 
