@@ -14,8 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 --> 
-
-<br> <br> 
+<a href="https://hits.sh/github.com/Boi-Ngo/"><img alt="Hits" src="https://hits.sh/github.com/Boi-Ngo.svg?label=Perverts&color=141414&labelColor=000000"/></a>
+<br>
 ​<div align= "center"> 
 **everything rn is a HEAVY wip, expect changes to everything including the dni + byi here.**
 
