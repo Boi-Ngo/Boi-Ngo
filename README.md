@@ -16,6 +16,9 @@ Here are some ideas to get you started:
 --> 
 <a href="https://hits.sh/github.com/Boi-Ngo/"><img alt="Hits" src="https://hits.sh/github.com/Boi-Ngo.svg?label=Perverts&color=141414&labelColor=000000"/></a>
 <br>
+<div align= "center"> 
+  
+[🎄 𝑪𝒐𝒍𝒐𝒓 𝒎𝒚 𝒕𝒓𝒆𝒆! 🎄](https://colormytree.me/2026/01M8WE78VM04742PRAP7P40TD5)
 ​<div align= "center"> 
 **everything rn is a HEAVY wip, expect changes to everything including the dni + byi here.**
 
