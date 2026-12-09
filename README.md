@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 **everything rn is a HEAVY wip, expect changes to everything including the dni + byi here.**
 
 [ - 𝑺𝑷 - ](https://myronnie.straw.page/) ~ [ - 𝑨𝑻𝑨 - ](https://boingo.atabook.org/)
-<p align="center"> 𝑭𝑼𝑳𝑳 𝑫𝑵𝑰 + 𝑰𝑵𝑻 𝒊𝒔 𝒐𝒏 𝒎𝒚 𝒔𝒕𝒓𝒂𝒘 | 𝐛𝐞𝐢𝐧𝐠 𝐮𝐩𝐝𝐚𝐭𝐞𝐝 !
+<p align="center"> 𝑭𝑼𝑳𝑳 𝑫𝑵𝑰 𝒊𝒔 𝒐𝒏 𝒎𝒚 𝒔𝒕𝒓𝒂𝒘 | 𝐛𝐞𝐢𝐧𝐠 𝐮𝐩𝐝𝐚𝐭𝐞𝐝 !
 <br>
 <div align="center">
 <details>
