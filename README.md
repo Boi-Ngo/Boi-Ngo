@@ -20,7 +20,7 @@ Here are some ideas to get you started:
   
 [🎄 𝑪𝒐𝒍𝒐𝒓 𝒎𝒚 𝒕𝒓𝒆𝒆! 🎄](https://colormytree.me/2026/01M8WE78VM04742PRAP7P40TD5)
 ​<div align= "center"> 
-**everything rn is a HEAVY wip, expect changes to everything including the dni + byi here.**
+**I'm SO sorry if i signed your tree, i did NOT get the memo that we were writing sweet heartfelt messages and not "merry fartmas" IM SO SORRY IMSORYRE I LOVE YOU GUYS**
 
 [ - 𝑺𝑷 - ](https://myronnie.straw.page/) ~ [ - 𝑨𝑻𝑨 - ](https://boingo.atabook.org/)
 <p align="center"> 𝑭𝑼𝑳𝑳 𝑫𝑵𝑰 𝒊𝒔 𝒐𝒏 𝒎𝒚 𝒔𝒕𝒓𝒂𝒘
